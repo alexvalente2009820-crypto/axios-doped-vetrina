@@ -34,7 +34,9 @@ Nelle schermate i nomi e i dati sono inventati.
 
 ## Scaricare
 
-La versione per Android (APK) non è ancora disponibile.
+**Beta per Android (APK), in arrivo.** Serve per vedere le funzioni con dati di esempio: non si può collegare al registro e la classe non è attiva.
+
+**Se la beta avrà successo entro l'8 gennaio, la versione completa andrà online.**
 
 ## Hai un'idea?
 
