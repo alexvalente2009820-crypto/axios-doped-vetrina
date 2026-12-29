@@ -16,7 +16,7 @@ Nelle schermate i nomi e i dati sono inventati.
 
 - **Interrogazioni:** ognuno indica preferenze e giorni impossibili, l'app propone i turni, poi ci si può scambiare con il sì di entrambi. L'ordine di arrivo non conta.
 - **Voti:** medie per materia e generale, e che voto serve per arrivare a una media.
-- **Compiti e verifiche:** anche aggiunti a mano, con il calendario.
+- **Compiti e verifiche:** anche aggiunti a mano, con il calendario e una stima del tempo per i compiti.
 - **Assenze, orario, lezioni, annotazioni, circolari e materiale didattico.**
 - **Registro Axios, facoltativo:** sul telefono l'app può leggere i dati dal registro. Senza, funziona a mano. Non esistono API ufficiali, quindi il collegamento può smettere di funzionare.
 
@@ -36,7 +36,7 @@ Nelle schermate i nomi e i dati sono inventati.
 
 **[Scarica la beta per Android (APK, circa 105 MB)](https://github.com/alexvalente2009820-crypto/axios-doped-vetrina/releases/download/beta-1/AxiosPro-beta.apk)**
 
-Serve per vedere le funzioni con dati di esempio: non si può collegare al registro e la classe non è attiva. Si installa aprendo il file sul telefono e consentendo l'installazione da questa origine.
+Serve per vedere le funzioni con dati di esempio: non si può collegare al registro, la classe non è attiva e le circolari sono spente. Si installa aprendo il file sul telefono e consentendo l'installazione da questa origine.
 
 **Se la beta avrà successo entro l'8 gennaio, la versione completa andrà online.**
 
