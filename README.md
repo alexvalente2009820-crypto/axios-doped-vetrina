@@ -34,7 +34,9 @@ Nelle schermate i nomi e i dati sono inventati.
 
 ## Scaricare
 
-**Beta per Android (APK), in arrivo.** Serve per vedere le funzioni con dati di esempio: non si può collegare al registro e la classe non è attiva.
+**[Scarica la beta per Android (APK, circa 105 MB)](https://github.com/alexvalente2009820-crypto/axios-doped-vetrina/releases/download/beta-1/AxiosPro-beta.apk)**
+
+Serve per vedere le funzioni con dati di esempio: non si può collegare al registro e la classe non è attiva. Si installa aprendo il file sul telefono e consentendo l'installazione da questa origine.
 
 **Se la beta avrà successo entro l'8 gennaio, la versione completa andrà online.**
 
